@@ -1,0 +1,53 @@
+.hashmap-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bucket {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.index {
+    width: 64px;
+    height: 64px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    align-content: center;
+    justify-content: center;
+}
+
+.nodes {
+    display: flex;
+    gap: 1rem;
+}
+
+.node {
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 5px 0;
+}
+
+.node.selected {
+    animation: pulse 1s ease-out infinite alternate;
+}
+
+.key {
+    /*border-bottom: 2px solid black;*/
+}
+
+.key, .value {
+    padding: 0 25px;
+}
+
+@keyframes pulse {
+    from {
+        background-color: lightgray;
+    }
+    to {
+        background-color: red;
+    }
+}
